@@ -1,19 +1,29 @@
 # C++ Project Lab
 
-> TODO: Give the project a short description.
 
+библиотека с базовыми геометрическими функциями и небольшое консольное приложение для проверки.
 ## Goals
-- [ ] TODO: Explain what the program does.
-- [ ] TODO: Add prerequisites (compiler, CMake version).
-- [ ] TODO: Add build instructions.
-- [ ] TODO: Add test instructions.
+
+
+
 - [ ] TODO: Add an example run.
 
 ## Project structure
-TODO: Describe `include/`, `src/`, `app/` and `tests/`.
+- `include/geometry/` — заголовочный файл `geometry.hpp`.
+- `src/` — код функций (`geometry.cpp`).
+- `app/` — программа, где вызываются функции (`main.cpp`).
+- `tests/` — тесты (`test_geometry.cpp`).
+Необходим Компилятор с поддержкой C++ и CMake 3.16 или новее.
+
 
 ## Build
 TODO
-
+```
+cmake -S . -B build
+cmake --build build
+```
 ## Tests
 TODO
+```
+ctest --test-dir build --output-on-failure
+```
